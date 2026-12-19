@@ -1,0 +1,494 @@
+[
+  {
+    "id": "flight-mustang",
+    "name": "P-51 Mustang",
+    "category": "Air",
+    "detail": "Single propeller",
+    "source": "Little Flight",
+    "forward": "-Z",
+    "speed": 533,
+    "gear": [
+      [
+        "TailGear",
+        1
+      ],
+      [
+        "LeftGear",
+        -1
+      ],
+      [
+        "RightGear",
+        1
+      ]
+    ],
+    "propeller": "Propeller",
+    "file": "flight-mustang.glb",
+    "rev": "16ef8eb6ce1aa2"
+  },
+  {
+    "id": "rail-Billy",
+    "name": "Puffing Billy",
+    "category": "Rail",
+    "detail": "Australia · 40 km/h",
+    "source": "Little Rails",
+    "units": 5,
+    "route": "Belgrave → Lakeside",
+    "model": "Puffing Billy · 3A",
+    "file": "rail-Billy.glb",
+    "rev": "8b43574cde10a3"
+  },
+  {
+    "id": "rail-ETR1000",
+    "name": "Frecciarossa",
+    "category": "Rail",
+    "detail": "Italy · 300 km/h",
+    "source": "Little Rails",
+    "units": 8,
+    "route": "Milan → Rome",
+    "model": "Frecciarossa 1000",
+    "file": "rail-ETR1000.glb",
+    "rev": "ed68c648aba23e"
+  },
+  {
+    "id": "flight-concorde",
+    "name": "Concorde",
+    "category": "Air",
+    "detail": "Supersonic airliner",
+    "source": "Little Flight",
+    "forward": "-Z",
+    "speed": 918,
+    "gear": [
+      [
+        "NoseGear",
+        1
+      ],
+      [
+        "LeftGear",
+        -1
+      ],
+      [
+        "RightGear",
+        -1
+      ]
+    ],
+    "file": "flight-concorde.glb",
+    "rev": "7a7435b47ff083"
+  },
+  {
+    "id": "rail-zoo",
+    "name": "Zoo bus",
+    "category": "Road",
+    "detail": "Kolmården",
+    "source": "Little Rails",
+    "file": "rail-zoo.glb",
+    "rev": "480d5e74dca1b1"
+  },
+  {
+    "id": "flight-rescue",
+    "name": "Rescue helicopter",
+    "category": "Air",
+    "detail": "Coastal patrol",
+    "source": "Little Flight",
+    "forward": "-Z",
+    "file": "flight-rescue.glb",
+    "rev": "7142102a36202e"
+  },
+  {
+    "id": "rail-N700S",
+    "name": "Shinkansen",
+    "category": "Rail",
+    "detail": "Japan · 285 km/h",
+    "source": "Little Rails",
+    "units": 8,
+    "route": "Tokyo → Shin-Osaka",
+    "model": "Shinkansen · N700S",
+    "file": "rail-N700S.glb",
+    "rev": "31989f35355523"
+  },
+  {
+    "id": "rail-tractor",
+    "name": "Tractor",
+    "category": "Road",
+    "detail": "French countryside",
+    "source": "Little Rails",
+    "file": "rail-tractor.glb",
+    "rev": "c66de7ace1e9d4"
+  },
+  {
+    "id": "rail-cruise",
+    "name": "Cruise ship",
+    "category": "Water",
+    "detail": "Singapore",
+    "source": "Little Rails",
+    "file": "rail-cruise.glb",
+    "rev": "9c79d4c384b893"
+  },
+  {
+    "id": "rail-Dragon",
+    "name": "Dragon Coaster",
+    "category": "Rail",
+    "detail": "Fun Rides · 100 km/h",
+    "source": "Little Rails",
+    "units": 4,
+    "route": "Dragon Gate → Star Pier",
+    "model": "Star Pier · Dragon Coaster",
+    "file": "rail-Dragon.glb",
+    "rev": "7d89f35e69e5fb"
+  },
+  {
+    "id": "flight-blackbird",
+    "name": "SR-71 Blackbird",
+    "category": "Air",
+    "detail": "Fastest in Little Flight",
+    "source": "Little Flight",
+    "forward": "-Z",
+    "speed": 1170,
+    "gear": [
+      [
+        "NoseGear",
+        1
+      ],
+      [
+        "LeftGear",
+        -1
+      ],
+      [
+        "RightGear",
+        -1
+      ]
+    ],
+    "file": "flight-blackbird.glb",
+    "rev": "0e15ff521dd30a"
+  },
+  {
+    "id": "rail-X2000",
+    "name": "X 2000",
+    "category": "Rail",
+    "detail": "Sweden · 200 km/h",
+    "source": "Little Rails",
+    "units": 7,
+    "route": "Stockholm → Göteborg",
+    "model": "SJ X 2000 · 2008",
+    "file": "rail-X2000.glb",
+    "rev": "33837c0913e90c"
+  },
+  {
+    "id": "rail-TGV",
+    "name": "TGV",
+    "category": "Rail",
+    "detail": "France · 300 km/h",
+    "source": "Little Rails",
+    "units": 10,
+    "route": "Paris → Nantes",
+    "model": "TGV inOui · 4704",
+    "file": "rail-TGV.glb",
+    "rev": "96a6a1a9a0523c"
+  },
+  {
+    "id": "flight-b52",
+    "name": "B-52 Stratofortress",
+    "category": "Air",
+    "detail": "Eight jet engines",
+    "source": "Little Flight",
+    "forward": "-Z",
+    "speed": 799,
+    "gear": [
+      [
+        "FrontL",
+        1
+      ],
+      [
+        "FrontR",
+        1
+      ],
+      [
+        "RearL",
+        -1
+      ],
+      [
+        "RearR",
+        -1
+      ],
+      [
+        "TipL",
+        -1
+      ],
+      [
+        "TipR",
+        -1
+      ]
+    ],
+    "file": "flight-b52.glb",
+    "rev": "914b3225fb785e"
+  },
+  {
+    "id": "flight-airliner",
+    "name": "Passenger jet",
+    "category": "Air",
+    "detail": "Airport traffic",
+    "source": "Little Flight",
+    "forward": "-Z",
+    "file": "flight-airliner.glb",
+    "rev": "e291ecaccd9411"
+  },
+  {
+    "id": "rail-ER1",
+    "name": "Mälartåg",
+    "category": "Rail",
+    "detail": "Sweden · 200 km/h",
+    "source": "Little Rails",
+    "units": 4,
+    "route": "Stockholm → Kolmården",
+    "model": "Mälartåg · ER1",
+    "file": "rail-ER1.glb",
+    "rev": "63a2cbd0708910"
+  },
+  {
+    "id": "rail-C30",
+    "name": "Blå linjen",
+    "category": "Rail",
+    "detail": "Sweden · 80 km/h",
+    "source": "Little Rails",
+    "units": 4,
+    "route": "Akalla → T-Centralen",
+    "model": "Tunnelbana · C30",
+    "file": "rail-C30.glb",
+    "rev": "f0a22de529f1de"
+  },
+  {
+    "id": "rail-X3",
+    "name": "Arlanda Express",
+    "category": "Rail",
+    "detail": "Sweden · 200 km/h",
+    "source": "Little Rails",
+    "units": 4,
+    "route": "Stockholm → Arlanda",
+    "model": "Arlanda Express · X3",
+    "file": "rail-X3.glb",
+    "rev": "447f88050dfd88"
+  },
+  {
+    "id": "rail-Sentosa",
+    "name": "Sentosa Express",
+    "category": "Rail",
+    "detail": "Singapore · 60 km/h",
+    "source": "Little Rails",
+    "units": 2,
+    "route": "VivoCity → Beach",
+    "model": "Sentosa Express · Monorail",
+    "file": "rail-Sentosa.glb",
+    "rev": "1937eb61242dc9"
+  },
+  {
+    "id": "rail-Steam",
+    "name": "Durango Steam",
+    "category": "Rail",
+    "detail": "USA · 80 km/h",
+    "source": "Little Rails",
+    "units": 5,
+    "route": "Durango → Silverton",
+    "model": "Durango & Silverton · 482",
+    "file": "rail-Steam.glb",
+    "rev": "76ec8b4886bfc5"
+  },
+  {
+    "id": "rail-Buttercup",
+    "name": "Little Choo Choo",
+    "category": "Rail",
+    "detail": "Fun Rides · 60 km/h",
+    "source": "Little Rails",
+    "units": 4,
+    "route": "Buttercup Park → Windmill Hill",
+    "model": "Buttercup Railway · No. 1",
+    "file": "rail-Buttercup.glb",
+    "rev": "02de3c5387d679"
+  },
+  {
+    "id": "rail-Ghost",
+    "name": "Ghost Train",
+    "category": "Rail",
+    "detail": "Fun Rides · 60 km/h",
+    "source": "Little Rails",
+    "units": 4,
+    "route": "Pumpkin Patch → Moon Castle",
+    "model": "Moon Castle · Boo Express",
+    "file": "rail-Ghost.glb",
+    "rev": "f3852402e6031e"
+  },
+  {
+    "id": "rail-Madaraka",
+    "name": "Madaraka Express",
+    "category": "Rail",
+    "detail": "Kenya · 120 km/h",
+    "source": "Little Rails",
+    "units": 6,
+    "route": "Nairobi → Mombasa",
+    "model": "Kenya Railways · Madaraka Express",
+    "file": "rail-Madaraka.glb",
+    "rev": "45b5ec7894ca37"
+  },
+  {
+    "id": "rail-sports",
+    "name": "Sports car",
+    "category": "Road",
+    "detail": "Italy",
+    "source": "Little Rails",
+    "file": "rail-sports.glb",
+    "rev": "73f4ca06a54c28"
+  },
+  {
+    "id": "rail-saloon",
+    "name": "Saloon",
+    "category": "Road",
+    "detail": "Road crossing",
+    "source": "Little Rails",
+    "file": "rail-saloon.glb",
+    "rev": "615399da57fa90"
+  },
+  {
+    "id": "rail-taxi",
+    "name": "Taxi",
+    "category": "Road",
+    "detail": "Road crossing",
+    "source": "Little Rails",
+    "file": "rail-taxi.glb",
+    "rev": "d382c3abc14664"
+  },
+  {
+    "id": "rail-estate",
+    "name": "Estate car",
+    "category": "Road",
+    "detail": "Road crossing",
+    "source": "Little Rails",
+    "file": "rail-estate.glb",
+    "rev": "46503aa142611e"
+  },
+  {
+    "id": "rail-van",
+    "name": "Delivery van",
+    "category": "Road",
+    "detail": "Road crossing",
+    "source": "Little Rails",
+    "file": "rail-van.glb",
+    "rev": "89e61759fcc0b8"
+  },
+  {
+    "id": "rail-scooter",
+    "name": "Scooter",
+    "category": "Road",
+    "detail": "Tuscany",
+    "source": "Little Rails",
+    "file": "rail-scooter.glb",
+    "rev": "7c3966f0ee2342"
+  },
+  {
+    "id": "rail-dhow",
+    "name": "Dhow",
+    "category": "Water",
+    "detail": "Mombasa",
+    "source": "Little Rails",
+    "file": "rail-dhow.glb",
+    "rev": "4d6a536db228b1"
+  },
+  {
+    "id": "rail-ferry",
+    "name": "Ferry",
+    "category": "Water",
+    "detail": "Island crossing",
+    "source": "Little Rails",
+    "file": "rail-ferry.glb",
+    "rev": "fcb3d97308e15d"
+  },
+  {
+    "id": "rail-sail",
+    "name": "Sailboat",
+    "category": "Water",
+    "detail": "Sweden",
+    "source": "Little Rails",
+    "file": "rail-sail.glb",
+    "rev": "e0e952d6886cd1"
+  },
+  {
+    "id": "rail-balloon",
+    "name": "Hot air balloon",
+    "category": "Air",
+    "detail": "France",
+    "source": "Little Rails",
+    "file": "rail-balloon.glb",
+    "rev": "7048ae7fdd5004"
+  },
+  {
+    "id": "rail-jet",
+    "name": "Arlanda jet",
+    "category": "Air",
+    "detail": "Stockholm",
+    "source": "Little Rails",
+    "file": "rail-jet.glb",
+    "rev": "f2d442069790b1"
+  },
+  {
+    "id": "rail-local",
+    "name": "Local train",
+    "category": "Rail",
+    "detail": "Passing train",
+    "source": "Little Rails",
+    "units": 4,
+    "file": "rail-local.glb",
+    "rev": "40f825645b8956"
+  },
+  {
+    "id": "rail-wagon",
+    "name": "Freight train",
+    "category": "Rail",
+    "detail": "Container transport",
+    "source": "Little Rails",
+    "units": 7,
+    "file": "rail-wagon.glb",
+    "rev": "42700e71323cfe"
+  },
+  {
+    "id": "flight-prop-0",
+    "name": "Airport bus",
+    "category": "Road",
+    "detail": "Sky Harbour",
+    "source": "Little Flight",
+    "file": "flight-prop-0.glb",
+    "rev": "f9778dcd41787e"
+  },
+  {
+    "id": "flight-prop-1",
+    "name": "City car",
+    "category": "Road",
+    "detail": "Sky Harbour",
+    "source": "Little Flight",
+    "file": "flight-prop-1.glb",
+    "rev": "77caa4ad1ec214"
+  },
+  {
+    "id": "flight-prop-2",
+    "name": "Harbour ferry",
+    "category": "Water",
+    "detail": "Sky Harbour",
+    "source": "Little Flight",
+    "file": "flight-prop-2.glb",
+    "rev": "069a562598267a"
+  },
+  {
+    "id": "flight-prop-3",
+    "name": "Island sailboat",
+    "category": "Water",
+    "detail": "Sky Harbour",
+    "source": "Little Flight",
+    "file": "flight-prop-3.glb",
+    "rev": "5bc7ee0ac52ca7"
+  },
+  {
+    "id": "flight-prop-4",
+    "name": "Cable car",
+    "category": "Rail",
+    "detail": "Snow Peaks",
+    "source": "Little Flight",
+    "file": "flight-prop-4.glb",
+    "rev": "35378b3b977e4e"
+  }
+]

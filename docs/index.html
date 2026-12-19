@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Little Garage</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Little Garage">
+<meta name="theme-color" content="#183c60">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon180.png">
+<link rel="icon" href="icon192.png">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<canvas id="hangar" aria-hidden="true"></canvas>
+<canvas id="stage" aria-label="Vehicle viewer. Drag to turn, pinch to zoom, use two fingers to move. Double tap to reset."></canvas>
+<header><h1><svg viewBox="0 0 70 60"><path fill="#fff5d5" d="M7 25 35 6l28 19v31H7z"/><path fill="#ef4e36" stroke="#fff" stroke-width="3" stroke-linejoin="round" d="M2 23 35 2l33 21-5 8-28-18L7 31z"/><path fill="#173955" d="M15 31h40v25H15z"/><path fill="#ffbe24" d="M18 45h34v9H18zM21 45l5-9h18l5 9"/><path stroke="#265376" stroke-width="5" d="M27 41h16"/><path stroke="#fff" stroke-width="4" d="M21 49h5m18 0h5"/><path stroke="#142d47" stroke-width="6" d="M22 54v5m26-5v5"/></svg>Little&nbsp;<span>Garage</span></h1>
+<button id="sound" aria-label="Sound" data-icon="sound"></button><button id="full" aria-label="Full screen" data-icon="expand"></button></header>
+<aside><button id="plus" aria-label="Zoom in" data-icon="plus"></button><button id="minus" aria-label="Zoom out" data-icon="minus"></button><button id="reset" aria-label="Reset view" data-icon="reset"></button><button id="spin" aria-label="Spin" data-icon="spin" aria-pressed="false"></button></aside>
+<div id="parts" hidden><button id="part" data-icon="rail"></button><button id="whole" aria-label="Whole train">Whole train</button></div>
+<div id="status" role="status">Opening the garage…</div>
+<footer>
+<div id="controls"><button id="prev" aria-label="Previous vehicle" data-icon="prev"></button>
+<button id="name" aria-label="Vehicle details"><span id="title"></span><b>i</b></button>
+<button id="next" aria-label="Next vehicle" data-icon="next"></button></div>
+<div id="dock"><button id="all" data-icon="grid" aria-label="All vehicles">All</button><div id="strip"></div></div>
+</footer>
+<dialog id="library"><div class="top"><h2>My collection <small id="count"></small></h2><button data-close data-icon="close" aria-label="Close"></button></div>
+<nav></nav><section></section></dialog>
+<dialog id="info"><div class="top"><h2 id="detailName"></h2><button data-close data-icon="close" aria-label="Close"></button></div>
+<div id="facts"></div><p>Drag to turn. Pinch to zoom. Move with two fingers or a right drag. Double tap to reset.</p></dialog>
+<script src="stills.js"></script><script type="module" src="app.js"></script>
+</body></html>
